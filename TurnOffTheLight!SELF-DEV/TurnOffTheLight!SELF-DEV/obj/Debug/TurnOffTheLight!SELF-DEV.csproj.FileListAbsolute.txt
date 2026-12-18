@@ -1,0 +1,11 @@
+C:\Users\bulkb\Desktop\TurnOffTheLight!SELF-DEV\TurnOffTheLight!SELF-DEV\TurnOffTheLight!SELF-DEV\obj\Debug\TurnOffTheLight!SELF-DEV.csproj.AssemblyReference.cache
+C:\Users\bulkb\Desktop\TurnOffTheLight!SELF-DEV\TurnOffTheLight!SELF-DEV\TurnOffTheLight!SELF-DEV\obj\Debug\TurnOffTheLight_SELF_DEV.FormMain.resources
+C:\Users\bulkb\Desktop\TurnOffTheLight!SELF-DEV\TurnOffTheLight!SELF-DEV\TurnOffTheLight!SELF-DEV\obj\Debug\TurnOffTheLight_SELF_DEV.Properties.Resources.resources
+C:\Users\bulkb\Desktop\TurnOffTheLight!SELF-DEV\TurnOffTheLight!SELF-DEV\TurnOffTheLight!SELF-DEV\obj\Debug\TurnOffTheLight!SELF-DEV.csproj.GenerateResource.cache
+C:\Users\bulkb\Desktop\TurnOffTheLight!SELF-DEV\TurnOffTheLight!SELF-DEV\TurnOffTheLight!SELF-DEV\obj\Debug\TurnOffTheLight!SELF-DEV.csproj.CoreCompileInputs.cache
+C:\Users\bulkb\Desktop\TurnOffTheLight!SELF-DEV\TurnOffTheLight!SELF-DEV\TurnOffTheLight!SELF-DEV\bin\Debug\TurnOffTheLight!SELF-DEV.exe.config
+C:\Users\bulkb\Desktop\TurnOffTheLight!SELF-DEV\TurnOffTheLight!SELF-DEV\TurnOffTheLight!SELF-DEV\bin\Debug\TurnOffTheLight!SELF-DEV.exe
+C:\Users\bulkb\Desktop\TurnOffTheLight!SELF-DEV\TurnOffTheLight!SELF-DEV\TurnOffTheLight!SELF-DEV\bin\Debug\TurnOffTheLight!SELF-DEV.pdb
+C:\Users\bulkb\Desktop\TurnOffTheLight!SELF-DEV\TurnOffTheLight!SELF-DEV\TurnOffTheLight!SELF-DEV\obj\Debug\TurnOffTheLight!SELF-DEV.exe
+C:\Users\bulkb\Desktop\TurnOffTheLight!SELF-DEV\TurnOffTheLight!SELF-DEV\TurnOffTheLight!SELF-DEV\obj\Debug\TurnOffTheLight!SELF-DEV.pdb
+C:\Users\bulkb\Desktop\TurnOffTheLight!SELF-DEV\TurnOffTheLight!SELF-DEV\TurnOffTheLight!SELF-DEV\obj\Debug\TurnOffTheLight_SELF_DEV.FormGame.resources
